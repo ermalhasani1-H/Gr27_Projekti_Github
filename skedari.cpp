@@ -57,6 +57,3 @@ void lexoNgaSkedari(vector<Liber>& librat) {
 
     skedari.close();
 }
-    
-
-//DONE; Enisa 
