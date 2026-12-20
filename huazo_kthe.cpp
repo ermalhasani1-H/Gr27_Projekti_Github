@@ -18,7 +18,7 @@ void huazoLiber(vector<Liber>& librat) {
             if(librat[i].iHuazuar){
                 cout << "Ky liber eshte i huazuar.\n";
             }else{
-                librat[i].iHuazuar = false;
+                librat[i].iHuazuar = true;
                 cout << "Libri u huazua me sukses.\n";
             }
             break;
@@ -43,7 +43,7 @@ void kthejeLiber(vector<Liber>& librat) {
         if(!librat[i].iHuazuar){
                 cout << "Ky liber nuk eshte i huazuar.\n";
             }else{
-                librat[i].iHuazuar = true;
+                librat[i].iHuazuar = false;
                 cout << "Libri u kthye me sukses.\n";
             }
             break;
