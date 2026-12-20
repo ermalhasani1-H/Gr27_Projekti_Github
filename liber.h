@@ -17,3 +17,4 @@ void huazoLiber(vector<Liber>& librat);
 void kthejeLiber(vector<Liber>& librat);
 void ruajNeSkedar(const vector<Liber>& librat);
 void lexoNgaSkedari(vector<Liber>& librat);
+void shfaqStatistikat(const vector<Liber>& librat);
